@@ -3,8 +3,7 @@
 Web aplikacija u HTML-u, CSS-u i JavaScriptu. Portfolio (o meni, projekti, vještine, kontakt) vide samo korisnici prijavljeni putem Google računa. Prijavu obavlja Firebase Authentication.
 
 3. seminarski rad iz predmeta Softversko inženjerstvo.
-
-**Stranica uživo:** `https://TVOJEIME.github.io/NAZIV-REPOA/login.html`
+https://mirzamadzak-spec.github.io/portfolio/login.html
 
 ## Funkcije
 
