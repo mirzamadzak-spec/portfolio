@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app" hidden>
+    <header class="topbar">
+      <nav>
+        <a href="#o-meni">O meni</a>
+        <a href="#projekti">Projekti</a>
+        <a href="#vjestine">Vještine</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+      <div class="user">
+        <span id="user-email"></span>
+        <button type="button" id="logout-btn" class="ghost">Odjava</button>
+      </div>
+    </header>
+
+    <main class="page">
+      <div class="hero">
+        <h1>Mirza Madzak</h1>
+        <p>Učenik četvrtog razreda, IT smjer. Pravim web stranice i učim kako da ih povežem s bazom.</p>
+      </div>
+
+      <section id="o-meni">
+        <h2>O meni</h2>
+        <p>Skolujem se u Trecoj gimnaziji u Sarajevu, u slobodno vrijeme se bavim programiranjem i izradom web stranica </p>
+      </section>
+
+      <section id="projekti">
+        <h2>Projekti</h2>
+        <div class="projekt">
+          <h3>Putovanje kroz Evropu</h3>
+          <p>Web stranica u HTML-u i CSS-u. Zamijeni opis svojim.</p>
+        </div>
+        <div class="projekt">
+          <h3>Firebase prijava</h3>
+          <p>Registracija i prijava korisnika pomoću Firebase Authentication.</p>
+        </div>
+        <div class="projekt">
+          <h3>Naziv trećeg projekta</h3>
+          <p>Kratak opis: šta je to i čime si ga napravio.</p>
+        </div>
+      </section>
+
+      <section id="vjestine">
+        <h2>Vještine</h2>
+        <ul class="vjestine">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Firebase</li><li>Git i GitHub</li>
+        </ul>
+      </section>
+
+      <section id="kontakt">
+        <h2>Kontakt</h2>
+        <p>Piši mi na <a href="mailto:tvoj@email.com">tvoj@email.com</a>.</p>
+      </section>
+    </main>
+  </div>
+  <script type="module" src="portfolio.js"></script>
+</body>
+</html>

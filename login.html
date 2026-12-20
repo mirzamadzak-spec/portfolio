@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prijava</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+  <main class="login-card">
+    <h1>Moj portfolio</h1>
+    <p class="sub">Prijavi se da vidiš radove.</p>
+
+    <div class="tabs">
+      <button type="button" id="tab-login" class="tab active">Prijava</button>
+      <button type="button" id="tab-signup" class="tab">Registracija</button>
+    </div>
+
+    <form id="login-form">
+      <label for="login-email">Email</label>
+      <input type="email" id="login-email" required autocomplete="email">
+      <label for="login-password">Lozinka</label>
+      <input type="password" id="login-password" required autocomplete="current-password">
+      <button type="submit" class="primary">Prijavi se</button>
+    </form>
+
+    <form id="signup-form" hidden>
+      <label for="signup-email">Email</label>
+      <input type="email" id="signup-email" required autocomplete="email">
+      <label for="signup-password">Lozinka (najmanje 6 znakova)</label>
+      <input type="password" id="signup-password" required minlength="6" autocomplete="new-password">
+      <button type="submit" class="primary">Kreiraj račun</button>
+    </form>
+
+    <p id="poruka" role="alert"></p>
+  </main>
+  <script type="module" src="login.js"></script>
+</body>
+</html>
